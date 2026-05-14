@@ -1,0 +1,9 @@
+import pygame  # pour les fonctionnalités de base de jeu
+import sys  # pour quitter le jeu
+import random
+
+# initialisation du jeu
+pygame.init()
+pass
+
+2+2
